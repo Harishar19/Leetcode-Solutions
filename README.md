@@ -35,6 +35,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Harishar19/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Harishar19/Leetcode-Solutions/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0680-valid-palindrome-ii](https://github.com/Harishar19/Leetcode-Solutions/tree/master/0680-valid-palindrome-ii) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Harishar19/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
 |  |
 | ------- |
@@ -110,6 +111,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/Harishar19/Leetcode-Solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Harishar19/Leetcode-Solutions/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0680-valid-palindrome-ii](https://github.com/Harishar19/Leetcode-Solutions/tree/master/0680-valid-palindrome-ii) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Harishar19/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
 | ------- |
